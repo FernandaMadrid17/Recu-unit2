@@ -8,7 +8,7 @@ from flask import Flask, request, jsonify, abort
 app = Flask(__name__)
 
 
-# Corrección 1: SQL Injection (CWE-89) -> consulta parametrizada
+# Corrección 1: SQL Injection (CWE-89) -> consulta parametrizada  
 @app.route("/usuario")
 def obtener_usuario():
     username = request.args.get("username", "")
